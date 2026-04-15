@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindi-English Translator</title>
+    <link rel="stylesheet" href="translator.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 Hindi ↔ English Translator</h1>
+            <p>Translate between Hindi and English instantly</p>
+            <button id="dark-mode-toggle">🌙 Dark Mode</button>
+        </header>
+
+        <div class="translator-box">
+            <div class="language-selector">
+                <button class="lang-btn active" data-direction="en-hi">
+                    English → Hindi
+                </button>
+                <button class="lang-btn" data-direction="hi-en">
+                    Hindi → English
+                </button>
+            </div>
+
+            <textarea id="input-text" placeholder="Type text..."></textarea>
+
+            <button id="translate-btn">Translate</button>
+
+            <div id="output-text" class="output-box">
+                Translation will appear here...
+            </div>
+
+            <button id="copy-btn" class="copy-btn">Copy</button>
+        </div>
+    </div>
+
+    <script src="translator.js"></script>
+</body>
+</html>
